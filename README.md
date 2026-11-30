@@ -15,7 +15,7 @@ Bu proje,  eğitsel amaçlı bir klavye olay izleyicisi masaüstü uygulamasıd�
 ## Kurulum ve Çalıştırma Adımları
 1. Bu depoyu bilgisayarınıza klonlayın veya ZIP olarak indirin:
    ```bash
-   git clone [https://github.com/YusufHexx/YMH219-KeyEventLogger.git](https://github.com/YusufHexx/YMH219-KeyEventLogger.git)
+   git clone https://github.com/YusufHexx/YMH219-KeyEventLogger.git
    ```
 2. Proje klasörü içerisindeki `.sln` (Solution) dosyasını **Visual Studio 2026** (veya .NET 10 SDK yüklü uyumlu bir Visual Studio sürümü) ile açın.
 3. Üst menüden **Build > Build Solution** (`Ctrl + Shift + B`) seçeneği ile projeyi derleyin.
