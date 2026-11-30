@@ -17,3 +17,22 @@ C:\Users\Yusuf\Desktop\Firat-5 Uygulama\Firat-5-Uygulama\2-KeyEventLogger\2-KeyE
 C:\Users\Yusuf\Desktop\Firat-5 Uygulama\Firat-5-Uygulama\2-KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\2-KeyEventLogger.genruntimeconfig.cache
 C:\Users\Yusuf\Desktop\Firat-5 Uygulama\Firat-5-Uygulama\2-KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\ref\2-KeyEventLogger.dll
 C:\Users\Yusuf\Desktop\Firat-5 Uygulama\Firat-5-Uygulama\2-KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\2-KeyEve.9FBBFEF7.Up2Date
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\bin\Debug\net10.0-windows\2-KeyEventLogger.exe
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\bin\Debug\net10.0-windows\2-KeyEventLogger.deps.json
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\bin\Debug\net10.0-windows\2-KeyEventLogger.runtimeconfig.json
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\bin\Debug\net10.0-windows\2-KeyEventLogger.runtimeconfig.dev.json
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\bin\Debug\net10.0-windows\2-KeyEventLogger.dll
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\bin\Debug\net10.0-windows\2-KeyEventLogger.pdb
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\_2_KeyEventLogger.Form1.resources
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\2-KeyEventLogger.csproj.GenerateResource.cache
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\2-KeyEventLogger.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\2-KeyEventLogger.AssemblyInfoInputs.cache
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\2-KeyEventLogger.AssemblyInfo.cs
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\2-KeyEventLogger.csproj.CoreCompileInputs.cache
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\2-KeyEventLogger.sourcelink.json
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\2-KeyEventLogger.dll
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\refint\2-KeyEventLogger.dll
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\2-KeyEventLogger.pdb
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\2-KeyEventLogger.genruntimeconfig.cache
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\ref\2-KeyEventLogger.dll
+C:\Users\Yusuf\Desktop\KeyEvent\KeyEventLogger\2-KeyEventLogger\obj\Debug\net10.0-windows\2-KeyEve.9FBBFEF7.Up2Date
