@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("2-KeyEventLogger")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c05e12ffe3b7d23b18f3d02bb32b63c111971780")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5bee0c3c7a45357bbb7d9fc143966c41ff9a1f24")]
 [assembly: System.Reflection.AssemblyProductAttribute("2-KeyEventLogger")]
 [assembly: System.Reflection.AssemblyTitleAttribute("2-KeyEventLogger")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
